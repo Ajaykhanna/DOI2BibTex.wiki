@@ -1,6 +1,14 @@
 Welcome to the DOI2BibTex Roadmap
 # 🚀 DOI to BibTeX Converter Project Roadmap
 
+## 🔄 Ongoing Tasks
+
+- [ ] 🧹 Regular code refactoring and optimization
+- [ ] 🚦 Continuous integration and deployment setup
+- [ ] 👂 User feedback collection and analysis
+- [ ] 📖 Documentation updates
+- [ ] 🔒 Security audits and updates
+
 ## 📘 Phase 1: Core Functionality Enhancements
 
 ### 🔑 1.1 Custom BibTeX Key Generator
@@ -112,13 +120,5 @@ Welcome to the DOI2BibTex Roadmap
 - [ ] Develop a plugin for Microsoft Word
 - [ ] Create a plugin for Google Docs
 - [ ] Implement citation insertion functionality in documents
-
-## 🔄 Ongoing Tasks
-
-- [ ] 🧹 Regular code refactoring and optimization
-- [ ] 🚦 Continuous integration and deployment setup
-- [ ] 👂 User feedback collection and analysis
-- [ ] 📖 Documentation updates
-- [ ] 🔒 Security audits and updates
 
 This roadmap is subject to change based on user feedback, technological advancements, and project priorities.
